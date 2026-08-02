@@ -70,7 +70,7 @@ source venv/bin/activate
    pip install -r requirements.txt
    ```
 
-4. Edit the script (`main.py`) and replace placeholders:
+4. Edit the config file (`config.json`) and replace placeholders:
    - `TOKEN` → Your Discord self-bot token.
    - `application_id` → The ID of the bot application.
    - `command_id` → The ID of the command.
