@@ -12,7 +12,7 @@ This self-bot automatically triggers a specified `/command` at a set interval us
 
 ## Requirements
 
-- Python 3.8+
+- Python 3.11+
 - `aiohttp`
 - `discord.py-self`
 
