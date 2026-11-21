@@ -1,0 +1,6 @@
+{
+    "token": "YOUR_TOKEN_HERE",
+    "controller_id": "YOUR_CONTROLLER_USER_ID",
+    "application_id": "302050872383242240",
+    "command_name": "bump"
+}

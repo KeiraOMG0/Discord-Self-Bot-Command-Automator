@@ -1,0 +1,29 @@
+# ── Secrets & personal runtime state (never commit) ──
+config.json
+sessions.json
+authorized_users.json
+*.tmp
+.env
+
+# ── Logs ──
+*.log
+bot_log.txt
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# ── Local-only reference material ──
+archive/
+old_main.py
+
+# ── Editors / OS ──
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store
